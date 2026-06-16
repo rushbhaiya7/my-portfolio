@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Protofolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #eef6ff;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #0b2d5c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #0b2d5c;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #333;
+        }
+
+        /* BUTTON */
+        .btn {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #0b2d5c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: black;
+        }
+
+        /* CARDS */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Skills</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Hi, I'm Web Developer 👋</h1>
+        <p>Main HTML, CSS aur JavaScript seekh raha hoon</p>
+
+        <a href="https://sites.google.com/view/fyro-gaming" target="_blank">
+        <button class="btn">Fyro Games</button>
+    </div>
+
+    <!-- CARDS -->
+    <div class="container">
+
+        <div class="card">
+            <h2>HTML</h2>
+            <p>Website structure banata hai</p>
+        </div>
+
+        <div class="card">
+            <h2>CSS</h2>
+            <p>Website ko design karta hai</p>
+        </div>
+
+        <div class="card">
+            <h2>JavaScript</h2>
+            <p>Website ko interactive banata hai</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
